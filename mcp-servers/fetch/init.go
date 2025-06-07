@@ -16,6 +16,9 @@ func init() {
 			"Fetch",
 			mcpservers.McpTypeEmbed,
 			mcpservers.WithNewServerFunc(NewServer),
+			mcpservers.WithGitHubURL(
+				"https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+			),
 			mcpservers.WithConfigTemplates(configTemplates),
 			mcpservers.WithTags([]string{"fetch", "web", "html", "markdown"}),
 			mcpservers.WithReadme(readme),
